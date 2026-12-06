@@ -65,9 +65,3 @@ Po zaimportowaniu pliku `database/database.sql` do bazy danych, możesz skorzyst
 | **Administrator** | `admin@salon.pl` | `haslo123` |
 | **Pracownik** | `marta.fryzjer@salon.pl` | `haslo123` |
 | **Klient** | `julia.klient@example.com` | `haslo123` |
-
-## Instalacja i Uruchomienie
-
-1. Sklonuj repozytorium:
-   ```bash
-   git clone [https://github.com/TwojaNazwaUzytkownika/TwojeRepozytorium.git](https://github.com/TwojaNazwaUzytkownika/TwojeRepozytorium.git)
