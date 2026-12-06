@@ -20,6 +20,29 @@ Kompleksowa aplikacja webowa do zarządzania rezerwacjami wizyt w salonie fryzje
 
 ## Architektura i Struktura Projektu
 
+# System Rezerwacji Wizyt - Salon Fryzjerski (Aura Fryzur)
+
+Kompleksowa aplikacja webowa do zarządzania rezerwacjami wizyt w salonie fryzjerskim, stworzona w czystym języku PHP (Vanilla PHP z architekturą MVC-like) oraz bazą danych MySQL/MariaDB.
+
+## Główne Funkcjonalności
+
+### Dla Klienta:
+* Rejestracja konta z walidacją oraz wysyłką potwierdzenia na e-mail, bezpieczne logowanie, obsługa resetowania zapomnianego hasła (token ważny 1 godzinę).
+* Inteligentny proces rezerwacji wizyty (Krok po kroku): wybór usługi z filtrowaniem po kategoriach, wybór pracownika, wybór daty w kalendarzu oraz godziny z automatyczną weryfikacją grafiku pracy i zapobieganiem kolizjom.
+* Panel klienta: przegląd przyszłych oraz zakończonych/anulowanych wizyt, możliwość samodzielnego odwoływania wizyt oraz edycja danych osobowych i zmiany hasła.
+
+### Dla Pracownika (Fryzjera):
+* Podgląd własnego grafiku pracy oraz zaplanowanych wizyt.
+* Zmiana statusów rezerwacji (np. potwierdzenie, zakończenie wizyty).
+
+### Dla Administratora:
+* Dashboard ze statystykami i podglądem kluczowych wskaźników salonu.
+* Zaawansowany widok kalendarza dziennego dla wszystkich lub wybranego fryzjera.
+* Pełne zarządzanie zasobami: kategorie, usługi, pracownicy, harmonogramy godzin pracy, użytkownicy oraz rezerwacje.
+
+## Architektura i Struktura Projektu
+
+```text
 /
 ├── database/
 │   └── database.sql            # Skrypt inicjalizujący bazę danych i dane testowe
@@ -42,6 +65,7 @@ Kompleksowa aplikacja webowa do zarządzania rezerwacjami wizyt w salonie fryzje
 │   ├── employee.php            # Panel pracownika
 │   └── admin.php               # Panel administratora
 └── README.md
+
 
 ## Bezpieczeństwo
 * Ochrona przed atakami CSRF za pomocą tokenów w formularzach POST.
