@@ -20,7 +20,6 @@ Kompleksowa aplikacja webowa do zarządzania rezerwacjami wizyt w salonie fryzje
 
 ## Architektura i Struktura Projektu
 
-```text
 /
 ├── database/
 │   └── database.sql            # Skrypt inicjalizujący bazę danych i dane testowe
@@ -43,3 +42,32 @@ Kompleksowa aplikacja webowa do zarządzania rezerwacjami wizyt w salonie fryzje
 │   ├── employee.php            # Panel pracownika
 │   └── admin.php               # Panel administratora
 └── README.md
+
+## Bezpieczeństwo
+* Ochrona przed atakami CSRF za pomocą tokenów w formularzach POST.
+* Bezpieczne haszowanie haseł za pomocą funkcji `password_hash()` (algorytm bcrypt) oraz weryfikacja przez `password_verify()`.
+* Ochrona przed SQL Injection dzięki sparametryzowanym zapytaniom PDO.
+* Ochrona przed enumeracją użytkowników na stronach logowania i odzyskiwania hasła.
+* Rygorystyczna kontrola dostępu po stronie serwera zależna od ról użytkowników (`client`, `employee`, `admin`).
+
+## Technologie
+* Backend: PHP 8+ (wzorzec proceduralno-modułowy, PDO)
+* Baza danych: MySQL / MariaDB (silnik InnoDB, pełne relacje kluczy obcych)
+* Frontend: HTML5, CSS3 (Flexbox, Grid, Responsive Design), JavaScript (Vanilla)
+* Serwer lokalny: XAMPP / WAMP / InfinityFree (Hosting produkcyjny)
+
+## Dane Testowe do Logowania
+
+Po zaimportowaniu pliku `database/database.sql` do bazy danych, możesz skorzystać z następujących kont testowych:
+
+| Rola | Adres E-mail | Hasło |
+| :--- | :--- | :--- |
+| **Administrator** | `admin@salon.pl` | `haslo123` |
+| **Pracownik** | `marta.fryzjer@salon.pl` | `haslo123` |
+| **Klient** | `julia.klient@example.com` | `haslo123` |
+
+## Instalacja i Uruchomienie
+
+1. Sklonuj repozytorium:
+   ```bash
+   git clone [https://github.com/TwojaNazwaUzytkownika/TwojeRepozytorium.git](https://github.com/TwojaNazwaUzytkownika/TwojeRepozytorium.git)
