@@ -65,6 +65,7 @@ Kompleksowa aplikacja webowa do zarządzania rezerwacjami wizyt w salonie fryzje
 │   ├── employee.php            # Panel pracownika
 │   └── admin.php               # Panel administratora
 └── README.md
+```
 
 
 ## Bezpieczeństwo
