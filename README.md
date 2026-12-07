@@ -22,7 +22,7 @@ Kompleksowa aplikacja webowa do zarządzania rezerwacjami wizyt w salonie fryzje
 
 ```text
 /
-├── database/
+├── data/
 │   └── database.sql            # Skrypt inicjalizujący bazę danych i dane testowe
 ├── public/
 │   ├── css/
